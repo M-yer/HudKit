@@ -1,0 +1,9 @@
+{
+  "type": "preload-native",
+  "name": "HudKit",
+  "author": "Mayer",
+  "description": "Move and resize your hearts, hunger, XP bar and hotbar in an on-screen editor. Buttons can stop turning the camera.",
+  "version": "v0.1.0",
+  "entry": "libHudKit.so",
+  "icon": "icon.png"
+}
