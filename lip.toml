@@ -1,0 +1,15 @@
+format = 4
+id = "github.com/M-yer/HudKit"
+version = "0.1.0"
+
+[info]
+name = "HudKit"
+description = "Move and resize your hearts, hunger, XP bar and hotbar in Minecraft Bedrock on Android."
+tags = ["native", "utility", "hud"]
+logo = "https://projects.1mayer.com/hudkit.webp"
+
+[[variants.""]]
+side = "client"
+platform = "android-arm64"
+preserve = ["mods/HudKit/config/config.json", "mods/HudKit/config/layout.txt", "mods/HudKit/config/grid.txt", "mods/HudKit/config/enabled.txt", "mods/HudKit/config/buttons-still.txt"]
+assets = [{ type = "mcmod", urls = ["https://github.com/M-yer/HudKit/releases/download/v{{version}}/HudKit.mcmod"] }]
